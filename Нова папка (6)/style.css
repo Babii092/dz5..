@@ -1,0 +1,21 @@
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 50px;
+  font-family: Arial;
+}
+.countdown div {
+  text-align: center;
+  background: #2196f3;
+  color: white;
+  width: 80px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.countdown p {
+  margin: 0;
+  background: #e0e0e0;
+  color: black;
+  padding: 5px;
+}
